@@ -143,10 +143,6 @@ PRODUCT_COPY_FILES += \
 
 $(call soong_config_set_bool,camera,override_format_from_reserved,true)
 
-# Configstore
-PRODUCT_PACKAGES += \
-    disable_configstore
-
 # Consumer IR
 ifneq ($(TARGET_IS_TABLET),true)
 PRODUCT_PACKAGES += \
